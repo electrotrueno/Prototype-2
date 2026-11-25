@@ -1751,6 +1751,8 @@ GameObject:
   - component: {fileID: 6407602154121235869}
   - component: {fileID: 7304864767266474223}
   - component: {fileID: 8010565486219840601}
+  - component: {fileID: 9195248425697361561}
+  - component: {fileID: 9113853747593101274}
   m_Layer: 0
   m_Name: Dog_GermanShepherd_01
   m_TagString: Untagged
@@ -1857,6 +1859,39 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 26c887ac6a6c7974ebbf835bf1349864, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DestroyOutOfBounds
+--- !u!65 &9195248425697361561
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3132289671899133129}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 0.09391756, y: 0.22485891, z: 0.27726227}
+  m_Center: {x: -0.008991576, y: 0.10289552, z: 0.026319956}
+--- !u!114 &9113853747593101274
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3132289671899133129}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c99b8938d3e3b5b40abbec644535403d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DetectCollisions
 --- !u!1 &3241804639660890488
 GameObject:
   m_ObjectHideFlags: 0
